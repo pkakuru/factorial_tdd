@@ -19,8 +19,8 @@ def test_factorial_five():
     assert factorial(5) == 120
 
 
-# def test_factorial_six():
-#     assert factorial(6) == 720
+def test_factorial_six():
+    assert factorial(6) == 720
 
 
 # def test_factorial_negative():
