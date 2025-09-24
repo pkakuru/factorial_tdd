@@ -23,6 +23,6 @@ def test_factorial_six():
     assert factorial(6) == 720
 
 
-# def test_factorial_negative():
-#     with pytest.raises(ValueError):
-#         factorial(-3)
+def test_factorial_negative():
+    with pytest.raises(ValueError):
+        factorial(-3)
